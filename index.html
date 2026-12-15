@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Бестиарий Севера — Интерактивная презентация команды</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,500;0,600;0,700;1,500&family=Nunito:wght@500;600;700;800&family=Ruslan+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Стартовое интро-видео при первом заходе на сайт -->
+  <div id="intro-video-overlay" class="intro-video-overlay">
+    <video id="intro-video" src="assets/intro_video.mp4" autoplay playsinline preload="auto"></video>
+  </div>
+
+  <!-- Глобальный фоновый Canvas для снега, искр, звёзд, пикселей и др. -->
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- Глобальный фоновый 3-слойный лес с параллаксом (сохраняется на всех слайдах) -->
+  <div class="parallax-forest is-intro-static" id="parallax-forest" aria-hidden="true">
+    <!-- Слой 1: Горы -->
+    <div class="forest-layer intro-layer-1">
+      <img src="assets/intro_mountains.webp" alt="" />
+    </div>
+
+    <!-- Слой 2: Средний хвойный лес и избушка с дымком -->
+    <div class="forest-layer intro-layer-2">
+      <img src="assets/intro_layer2.webp" alt="" />
+    </div>
+
+    <!-- Слой 3: Передний план — деревья, мостик, указатель с рунами -->
+    <div class="forest-layer intro-layer-3">
+      <img src="assets/intro_layer3.webp" alt="" />
+    </div>
+  </div>
+
+  <!-- Динамический фон для карточек (накладывается поверх леса) -->
+  <div id="dynamic-bg" class="dynamic-bg" aria-hidden="true">
+    <div class="bg-gradient-layer" id="bg-gradient"></div>
+    <div class="bg-aura-layer" id="bg-aura"></div>
+    <div class="bg-silhouette-layer" id="bg-silhouette"></div>
+  </div>
+
+  <!-- СЦЕНА 1: КИНЕМАТОГРАФИЧНОЕ ИНТРО -->
+  <section id="scene-intro" class="scene scene--active is-intro-static" aria-label="Вступление">
+    <button class="mini-btn stone-btn sound-toggle-btn sound-toggle-btn--intro is-on" type="button" title="Звук" aria-label="Переключить звук">
+      <svg viewBox="0 0 24 24" class="stone-icon"><path d="M4 9v6h4l5 4V5L8 9H4zm11.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zm2.5 0c0 3.04-1.72 5.67-4.25 6.96v-2.16A5.002 5.002 0 0016 12c0-2.06-1.24-3.83-3.25-4.8V5.04C16.28 6.33 18 8.96 18 12z"/></svg>
+    </button>
+    <!-- Затемнение перед появлением надписи -->
+    <div class="intro-darken" aria-hidden="true"></div>
+
+    <!-- Лапа чудовища, вытягивающаяся с разных сторон при наведении на кнопку -->
+    <div id="monster-paw" class="monster-paw from-bottom" aria-hidden="true">
+      <img src="assets/paw.webp" alt="" />
+    </div>
+
+    <div class="intro-content">
+      <div class="intro-magic-aura" aria-hidden="true"></div>
+      <img class="intro-logo" src="assets/logo_bestiary.webp" alt="Бестиарий Севера" />
+      <p class="intro-subtitle">Тайный гримуар команды, где код, мемы и дедлайны обретают плоть</p>
+      <button id="btn-watch" class="folk-btn wood-btn" type="button">
+        <span>Смотреть</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- СЦЕНА 2: ИНТЕРАКТИВНЫЕ КАРТОЧКИ (СВАЙПЕР) -->
+  <section id="scene-cards" class="scene" aria-label="Карточки команды">
+    <header class="cards-topbar">
+      <button id="btn-to-intro" class="mini-btn stone-btn" type="button" title="В лес" aria-label="Назад в лес">
+        <svg viewBox="0 0 24 24" class="stone-icon"><path d="M19 11H9.83l3.58-3.59L12 6l-6 6 6 6 1.41-1.41L9.83 13H19v-2z"/></svg>
+      </button>
+      <div class="topbar-title">Бестиарий Севера</div>
+      <div class="topbar-right">
+        <button class="mini-btn stone-btn voice-toggle-btn is-on" type="button" title="Голос сказителя" aria-label="Переключить голос сказителя">
+          <svg viewBox="0 0 24 24" class="stone-icon"><path d="M12 14a3 3 0 003-3V6a3 3 0 00-6 0v5a3 3 0 003 3zm5-3a1 1 0 10-2 0 3 3 0 01-6 0 1 1 0 10-2 0 5 5 0 004 4.9V19H9a1 1 0 100 2h6a1 1 0 100-2h-2v-3.1A5 5 0 0017 11z"/></svg>
+        </button>
+        <button class="mini-btn stone-btn sound-toggle-btn is-on" type="button" title="Звук" aria-label="Переключить звук">
+          <svg viewBox="0 0 24 24" class="stone-icon"><path d="M4 9v6h4l5 4V5L8 9H4zm11.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zm2.5 0c0 3.04-1.72 5.67-4.25 6.96v-2.16A5.002 5.002 0 0016 12c0-2.06-1.24-3.83-3.25-4.8V5.04C16.28 6.33 18 8.96 18 12z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="stage" id="card-stage">
+      <div class="deck-viewport" id="deck-viewport">
+        <!-- Стопка карт для финального сдувания ветром -->
+        <div id="wind-stack" class="wind-stack" aria-hidden="true"></div>
+        <div class="card-3d-wrap" id="card-3d-wrap">
+          <div class="card-flipper" id="card-flipper">
+            <!-- Лицевая сторона карточки -->
+            <div class="card-face card-face--front" id="card-front">
+              <img id="card-img" class="card-base-img" src="" alt="" draggable="false" />
+              <!-- Сюжетные эффекты внутри окна иллюстрации -->
+              <div class="card-art-window" id="card-art-window" aria-hidden="true">
+                <div class="card-art-fx" id="card-art-fx"></div>
+              </div>
+              <div class="card-glare" id="card-glare" aria-hidden="true"></div>
+            </div>
+
+            <!-- Рубашка карточки -->
+            <div class="card-face card-face--back">
+              <img src="assets/cards/back.webp" alt="Рубашка Бестиария Севера" draggable="false" />
+              <div class="card-glare" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="cards-bottombar">
+      <div class="bottom-controls">
+        <div class="topbar-counter" id="card-counter">1 / 18</div>
+      </div>
+      <div class="char-meta">
+        <span class="char-name" id="char-name">Лапшин Леша</span>
+        <span class="char-dot">•</span>
+        <span class="char-role" id="char-role">Тим-лид команды Север</span>
+      </div>
+      <div class="swipe-hint">Свайпай карточку мышкой, пальцем или стрелками ← →</div>
+    </footer>
+  </section>
+
+  <script src="audio.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
