@@ -2,7 +2,7 @@ const CARDS = [
   {
     name: 'Лапшин Леша',
     role: 'Тим-лид команды Север',
-    img: 'assets/cards/01.png',
+    img: 'assets/cards/01.webp',
     bg: 'radial-gradient(circle at 50% 35%, #1d3b4d 0%, #0d1d29 65%, #071017 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(125, 211, 252, 0.45), transparent 60%)',
     particle: 'snow',
@@ -12,7 +12,7 @@ const CARDS = [
   {
     name: 'Рожков Саша',
     role: 'Разработчик',
-    img: 'assets/cards/02.png',
+    img: 'assets/cards/02.webp',
     bg: 'radial-gradient(circle at 50% 35%, #144340 0%, #0b2423 65%, #061313 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(250, 204, 21, 0.42), transparent 60%)',
     particle: 'sparks',
@@ -22,7 +22,7 @@ const CARDS = [
   {
     name: 'Сарьян Дима',
     role: 'Разработчик',
-    img: 'assets/cards/03.png',
+    img: 'assets/cards/03.webp',
     bg: 'radial-gradient(circle at 50% 35%, #19314d 0%, #0d1b2c 65%, #060e18 100%)',
     aura: 'radial-gradient(circle at 50% 40%, rgba(253, 224, 71, 0.35), transparent 60%)',
     particle: 'stars',
@@ -32,7 +32,7 @@ const CARDS = [
   {
     name: 'Галюк Саша',
     role: 'Разработчик',
-    img: 'assets/cards/04.png',
+    img: 'assets/cards/04.webp',
     bg: 'radial-gradient(circle at 50% 35%, #5c1914 0%, #2b0a08 65%, #140403 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(249, 115, 22, 0.52), transparent 60%)',
     particle: 'fire',
@@ -42,7 +42,7 @@ const CARDS = [
   {
     name: 'Обухов Илья',
     role: 'Разработчик',
-    img: 'assets/cards/05.png',
+    img: 'assets/cards/05.webp',
     bg: 'radial-gradient(circle at 50% 35%, #1d422d 0%, #0d2116 65%, #06100a 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(251, 146, 60, 0.42), transparent 60%)',
     particle: 'fire',
@@ -52,7 +52,7 @@ const CARDS = [
   {
     name: 'Бабенко Миша',
     role: 'Разработчик',
-    img: 'assets/cards/06.jpg',
+    img: 'assets/cards/06.webp',
     bg: 'radial-gradient(circle at 50% 35%, #2b234d 0%, #141029 65%, #090714 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(192, 132, 252, 0.45), transparent 60%)',
     particle: 'gold',
@@ -62,7 +62,7 @@ const CARDS = [
   {
     name: 'Волковинский Андрей',
     role: 'Разработчик',
-    img: 'assets/cards/07.png',
+    img: 'assets/cards/07.webp',
     bg: 'radial-gradient(circle at 50% 35%, #542818 0%, #2a120b 65%, #140804 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(239, 68, 68, 0.45), transparent 60%)',
     particle: 'sparks',
@@ -72,7 +72,7 @@ const CARDS = [
   {
     name: 'Гришко Женя',
     role: 'Разработчик',
-    img: 'assets/cards/08.png',
+    img: 'assets/cards/08.webp',
     bg: 'radial-gradient(circle at 50% 35%, #214536 0%, #0f241b 65%, #07120d 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(163, 230, 53, 0.35), transparent 60%)',
     particle: 'leaves',
@@ -82,7 +82,7 @@ const CARDS = [
   {
     name: 'Сазонов Дима',
     role: 'Разработчик',
-    img: 'assets/cards/09.jpg',
+    img: 'assets/cards/09.webp',
     bg: 'radial-gradient(circle at 50% 35%, #223f34 0%, #10211b 65%, #07100d 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(74, 222, 128, 0.34), transparent 60%)',
     particle: 'leaves',
@@ -92,7 +92,7 @@ const CARDS = [
   {
     name: 'Квашнин Андрей',
     role: 'Разработчик',
-    img: 'assets/cards/10.png',
+    img: 'assets/cards/10.webp',
     bg: 'radial-gradient(circle at 50% 35%, #1f3c2d 0%, #0e1e16 65%, #060f0a 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(110, 231, 183, 0.36), transparent 60%)',
     particle: 'snow',
@@ -102,7 +102,7 @@ const CARDS = [
   {
     name: 'Сенотрусов Кирилл',
     role: 'Разработчик',
-    img: 'assets/cards/11.jpg',
+    img: 'assets/cards/11.webp',
     bg: 'radial-gradient(circle at 50% 35%, #1c3154 0%, #0c182b 65%, #060b16 100%)',
     aura: 'radial-gradient(circle at 50% 40%, rgba(56, 189, 248, 0.44), transparent 60%)',
     particle: 'stars',
@@ -112,7 +112,7 @@ const CARDS = [
   {
     name: 'Ищук Коля',
     role: 'Тестировщик',
-    img: 'assets/cards/12.jpg',
+    img: 'assets/cards/12.webp',
     bg: 'radial-gradient(circle at 50% 35%, #2c4a24 0%, #142611 65%, #091207 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(163, 230, 53, 0.42), transparent 60%)',
     particle: 'leaves',
@@ -122,7 +122,7 @@ const CARDS = [
   {
     name: 'Шаповалова Саша',
     role: 'Тестировщик',
-    img: 'assets/cards/13.png',
+    img: 'assets/cards/13.webp',
     bg: 'radial-gradient(circle at 50% 35%, #371b3d 0%, #1a0c1f 65%, #0c050f 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(217, 70, 239, 0.44), transparent 60%)',
     particle: 'glitch',
@@ -132,7 +132,7 @@ const CARDS = [
   {
     name: 'Кулаев Дима',
     role: 'Product Owner',
-    img: 'assets/cards/14.png',
+    img: 'assets/cards/14.webp',
     bg: 'radial-gradient(circle at 50% 35%, #364523 0%, #1a2410 65%, #0c1207 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(250, 204, 21, 0.38), transparent 60%)',
     particle: 'gold',
@@ -142,7 +142,7 @@ const CARDS = [
   {
     name: 'Васенев Ваня',
     role: 'Product Owner',
-    img: 'assets/cards/15.png',
+    img: 'assets/cards/15.webp',
     bg: 'radial-gradient(circle at 50% 35%, #1b3654 0%, #0d1b2b 65%, #060d17 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(250, 204, 21, 0.46), transparent 60%)',
     particle: 'gold',
@@ -152,7 +152,7 @@ const CARDS = [
   {
     name: 'Шулькин Женя',
     role: 'Product Owner',
-    img: 'assets/cards/16.png',
+    img: 'assets/cards/16.webp',
     bg: 'radial-gradient(circle at 50% 35%, #5c1919 0%, #2d0b0b 65%, #160404 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(248, 113, 113, 0.45), transparent 60%)',
     particle: 'sparks',
@@ -162,7 +162,7 @@ const CARDS = [
   {
     name: 'Лончакова Катя',
     role: 'Дизайнер интерфейсов',
-    img: 'assets/cards/17.png',
+    img: 'assets/cards/17.webp',
     bg: 'radial-gradient(circle at 50% 35%, #4f2536 0%, #26101a 65%, #12060b 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(244, 114, 182, 0.4), transparent 60%)',
     particle: 'feathers',
@@ -172,7 +172,7 @@ const CARDS = [
   {
     name: 'Лисица Света',
     role: 'Дизайнер интерфейсов',
-    img: 'assets/cards/18.png',
+    img: 'assets/cards/18.webp',
     bg: 'radial-gradient(circle at 50% 35%, #632414 0%, #311008 65%, #170603 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(251, 146, 60, 0.48), transparent 60%)',
     particle: 'pixels',
@@ -182,7 +182,7 @@ const CARDS = [
   {
     name: 'Легендарный пряник',
     role: 'Артефакт',
-    img: 'assets/cards/19.jpg',
+    img: 'assets/cards/19.webp',
     bg: 'radial-gradient(circle at 50% 35%, #6b4416 0%, #362109 65%, #1a0f04 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(250, 204, 21, 0.48), transparent 60%)',
     particle: 'gold',
@@ -191,7 +191,7 @@ const CARDS = [
   {
     name: 'IFRAME: Пожиратель спринтов',
     role: 'Рейд-босс',
-    img: 'assets/cards/20.jpg',
+    img: 'assets/cards/20.webp',
     bg: 'radial-gradient(circle at 50% 35%, #5c1212 0%, #2b0707 65%, #140303 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(239, 68, 68, 0.52), transparent 60%)',
     particle: 'fire',
@@ -200,7 +200,7 @@ const CARDS = [
   {
     name: 'Проклятие Чумного Доктора',
     role: 'Запретная карта',
-    img: 'assets/cards/21.jpg',
+    img: 'assets/cards/21.webp',
     bg: 'radial-gradient(circle at 50% 35%, #341d4a 0%, #180d24 65%, #0b0512 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(168, 85, 247, 0.46), transparent 60%)',
     particle: 'glitch',
@@ -209,7 +209,7 @@ const CARDS = [
   {
     name: 'Сбор анализов',
     role: 'Чилл-зона',
-    img: 'assets/cards/22.jpg',
+    img: 'assets/cards/22.webp',
     bg: 'radial-gradient(circle at 50% 35%, #234729 0%, #102413 65%, #071209 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(74, 222, 128, 0.38), transparent 60%)',
     particle: 'leaves',
@@ -218,7 +218,7 @@ const CARDS = [
   {
     name: 'Дежурный спринта',
     role: 'Хранитель доски',
-    img: 'assets/cards/23.jpg',
+    img: 'assets/cards/23.webp',
     bg: 'radial-gradient(circle at 50% 35%, #1f334a 0%, #0e1926 65%, #060b12 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(148, 163, 184, 0.42), transparent 60%)',
     particle: 'sparks',
@@ -227,7 +227,7 @@ const CARDS = [
   {
     name: 'Многоликая химера',
     role: 'Босс',
-    img: 'assets/cards/24.jpg',
+    img: 'assets/cards/24.webp',
     bg: 'radial-gradient(circle at 50% 35%, #5c2214 0%, #2d0f08 65%, #140603 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(249, 115, 22, 0.48), transparent 60%)',
     particle: 'fire',
@@ -236,7 +236,7 @@ const CARDS = [
   {
     name: 'Рейд в китайку',
     role: 'Кооп-ивент',
-    img: 'assets/cards/25.jpg',
+    img: 'assets/cards/25.webp',
     bg: 'radial-gradient(circle at 50% 35%, #691b18 0%, #360c0a 65%, #1a0504 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(251, 191, 36, 0.45), transparent 60%)',
     particle: 'gold',
@@ -245,7 +245,7 @@ const CARDS = [
   {
     name: 'Обеденная рыба',
     role: 'Токсик-атака',
-    img: 'assets/cards/26.jpg',
+    img: 'assets/cards/26.webp',
     bg: 'radial-gradient(circle at 50% 35%, #37471a 0%, #1a240b 65%, #0c1205 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(163, 230, 53, 0.46), transparent 60%)',
     particle: 'leaves',
@@ -254,7 +254,7 @@ const CARDS = [
   {
     name: 'Замес на дейлике',
     role: 'Событие',
-    img: 'assets/cards/27.jpg',
+    img: 'assets/cards/27.webp',
     bg: 'radial-gradient(circle at 50% 35%, #6b2e12 0%, #361608 65%, #1a0a03 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(251, 146, 60, 0.5), transparent 60%)',
     particle: 'sparks',
@@ -263,7 +263,7 @@ const CARDS = [
   {
     name: 'Сегодня на удалёнке',
     role: 'Заклинание',
-    img: 'assets/cards/28.jpg',
+    img: 'assets/cards/28.webp',
     bg: 'radial-gradient(circle at 50% 35%, #392754 0%, #1c122b 65%, #0d0814 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(192, 132, 252, 0.46), transparent 60%)',
     particle: 'stars',
@@ -272,7 +272,7 @@ const CARDS = [
   {
     name: 'Даша Мантулина',
     role: 'Стажёр-дизайнер интерфейсов',
-    img: 'assets/cards/29.jpg',
+    img: 'assets/cards/29.webp',
     bg: 'radial-gradient(circle at 50% 35%, #3d2459 0%, #1d102c 65%, #0c0614 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(132, 235, 84, 0.42), transparent 60%)',
     particle: 'stars',
@@ -281,7 +281,7 @@ const CARDS = [
   {
     name: 'Битва за очко Димы',
     role: 'Таинственное событие',
-    img: 'assets/cards/30.jpg',
+    img: 'assets/cards/30.webp',
     bg: 'radial-gradient(circle at 50% 35%, #4a235a 0%, #24102e 65%, #110617 100%)',
     aura: 'radial-gradient(circle at 50% 45%, rgba(192, 132, 252, 0.48), transparent 60%)',
     particle: 'glitch',
@@ -397,9 +397,9 @@ function goToScene(name) {
 // Лапы чудовищ при ховере на «Смотреть» (появляются по очереди и с разных сторон)
 const PAW_IMAGES = [
   'assets/paw.webp',
-  'assets/paw_2.png',
-  'assets/paw_3.png',
-  'assets/paw_4.png',
+  'assets/paw_2.webp',
+  'assets/paw_3.webp',
+  'assets/paw_4.webp',
 ];
 PAW_IMAGES.forEach((src) => { new Image().src = src; });
 
@@ -532,8 +532,8 @@ document.querySelectorAll('.sound-toggle-btn').forEach((btn) => {
 });
 
 function getVoiceUrl(card) {
-  const num = card.img.match(/(\d+)\.(png|jpe?g)$/i);
-  return num ? `assets/voice/${num[1]}.wav` : null;
+  const num = card.img.match(/(\d+)\.(png|jpe?g|webp)$/i);
+  return num ? `assets/voice/${num[1]}.mp3` : null;
 }
 
 document.querySelectorAll('.voice-toggle-btn').forEach((btn) => {
@@ -748,7 +748,7 @@ function playFinaleWind() {
     div.style.setProperty('--brot', `${28 + i * 12}deg`);
 
     const img = document.createElement('img');
-    img.src = i === stackCount - 1 ? 'assets/cards/back.jpg' : CARDS[cIdx].img;
+    img.src = i === stackCount - 1 ? 'assets/cards/back.webp' : CARDS[cIdx].img;
     img.alt = '';
     div.appendChild(img);
     windStack.appendChild(div);
