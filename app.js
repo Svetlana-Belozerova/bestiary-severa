@@ -650,7 +650,7 @@ function renderCard(idx) {
   const prevIdx = (idx - 1 + CARDS.length) % CARDS.length;
   new Image().src = CARDS[nextIdx].img;
   new Image().src = CARDS[prevIdx].img;
-  if (window.forestAudio) {
+  if (window.forestAudio && typeof window.forestAudio.preloadVoice === 'function') {
     window.forestAudio.preloadVoice(getVoiceUrl(card));
     window.forestAudio.preloadVoice(getVoiceUrl(CARDS[nextIdx]));
     window.forestAudio.preloadVoice(getVoiceUrl(CARDS[prevIdx]));
