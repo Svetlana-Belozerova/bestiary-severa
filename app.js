@@ -377,6 +377,14 @@ function shuffleCards() {
 // ========================
 function goToScene(name) {
   currentScene = name;
+  if (name === 'cards') {
+    shuffleCards();
+    currentIdx = 0;
+    renderCard(0);
+    setParticleMode(CARDS[0].particle);
+    dealCardEntrance();
+  }
+
   sceneIntro.classList.toggle('scene--active', name === 'intro');
   sceneCards.classList.toggle('scene--active', name === 'cards');
   parallaxForest.classList.toggle('is-dimmed', name === 'cards');
@@ -385,12 +393,6 @@ function goToScene(name) {
   if (name === 'intro') {
     if (window.forestAudio) window.forestAudio.stopSpeech();
     setParticleMode('embers');
-  } else if (name === 'cards') {
-    shuffleCards();
-    currentIdx = 0;
-    renderCard(0);
-    setParticleMode(CARDS[0].particle);
-    dealCardEntrance();
   }
 }
 
@@ -673,6 +675,7 @@ function dealCardEntrance(fromDirection = 1) {
   const startRot = fromDirection >= 0 ? 7 : -7;
   cardWrap.style.transform = `translate3d(${startX}px, -55px, 0) rotate(${startRot}deg) scale(0.84)`;
   cardWrap.style.opacity = '0';
+  void cardWrap.offsetWidth;
 
   requestAnimationFrame(() => {
     requestAnimationFrame(() => {
