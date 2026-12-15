@@ -645,11 +645,16 @@ function renderCard(idx) {
     setParticleMode(card.particle);
   }
 
-  // Предзагрузка соседних карточек
+  // Предзагрузка соседних карточек и их озвучки
   const nextIdx = (idx + 1) % CARDS.length;
   const prevIdx = (idx - 1 + CARDS.length) % CARDS.length;
   new Image().src = CARDS[nextIdx].img;
   new Image().src = CARDS[prevIdx].img;
+  if (window.forestAudio) {
+    window.forestAudio.preloadVoice(getVoiceUrl(card));
+    window.forestAudio.preloadVoice(getVoiceUrl(CARDS[nextIdx]));
+    window.forestAudio.preloadVoice(getVoiceUrl(CARDS[prevIdx]));
+  }
 }
 
 function dealCardEntrance(fromDirection = 1) {

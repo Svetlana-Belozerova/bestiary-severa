@@ -11,6 +11,7 @@ class ForestAudioEngine {
     this.isMuted = false;
     this.voiceEnabled = true;
     this.currentVoiceAudio = null;
+    this.voiceCache = new Map();
 
     this.scale = [146.83, 174.61, 196.0, 220.0, 261.63, 293.66, 329.63, 349.23, 392.0, 440.0, 523.25, 587.33];
   }
@@ -113,27 +114,45 @@ class ForestAudioEngine {
     this.fadeBgmTo(ducked ? this.bgmDuckVolume : this.bgmBaseVolume, 450);
   }
 
+  preloadVoice(voiceUrl) {
+    if (!voiceUrl) return null;
+    let audio = this.voiceCache.get(voiceUrl);
+    if (!audio) {
+      audio = new Audio(voiceUrl);
+      audio.preload = 'auto';
+      audio.volume = 1.0;
+
+      audio.addEventListener('play', () => {
+        if (this.currentVoiceAudio === audio) this.duckMusic(true);
+      });
+      audio.addEventListener('ended', () => {
+        if (this.currentVoiceAudio === audio) {
+          this.currentVoiceAudio = null;
+          this.duckMusic(false);
+        }
+      });
+      audio.addEventListener('error', () => {
+        if (this.currentVoiceAudio === audio) {
+          this.currentVoiceAudio = null;
+          this.duckMusic(false);
+        }
+      });
+
+      audio.load();
+      this.voiceCache.set(voiceUrl, audio);
+    }
+    return audio;
+  }
+
   speakCard(voiceUrl) {
     if (!this.voiceEnabled || this.isMuted || !voiceUrl) return;
     this.stopSpeech();
 
-    const audio = new Audio(voiceUrl);
-    audio.volume = 1.0;
-    this.currentVoiceAudio = audio;
+    const audio = this.preloadVoice(voiceUrl);
+    if (!audio) return;
 
-    audio.addEventListener('play', () => this.duckMusic(true));
-    audio.addEventListener('ended', () => {
-      if (this.currentVoiceAudio === audio) {
-        this.currentVoiceAudio = null;
-        this.duckMusic(false);
-      }
-    });
-    audio.addEventListener('error', () => {
-      if (this.currentVoiceAudio === audio) {
-        this.currentVoiceAudio = null;
-        this.duckMusic(false);
-      }
-    });
+    audio.currentTime = 0;
+    this.currentVoiceAudio = audio;
 
     audio.play().catch(() => {
       this.duckMusic(false);
