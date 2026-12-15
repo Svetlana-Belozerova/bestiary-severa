@@ -481,7 +481,7 @@ btnWatch.addEventListener('pointerenter', () => {
     pawOrderIdx = (pawOrderIdx + 1) % PAW_IMAGES.length;
   }
 
-  const isHoof = currentSrc.includes('paw_2.png');
+  const isHoof = currentSrc.includes('paw_2.');
   monsterPaw.style.transition = 'none';
   monsterPaw.className = `monster-paw ${side}${isHoof ? ' is-hoof' : ''} is-visible`;
 
